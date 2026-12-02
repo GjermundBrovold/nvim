@@ -962,6 +962,7 @@ do
   -- require 'custom.plugins.vimtex' --TODO: Setup typst instead, inspiration https://www.lazyvim.org/extras/lang/typst
   -- require 'custom.plugins.esp32'
   require 'custom.plugins.auto-session'
+  require 'custom.plugins.render-markdown'
 
   -- NOTE: You can add your own plugins, configuration, etc. in `lua/custom/plugins/*.lua`.
   --
